@@ -66,23 +66,15 @@ I'm passionate about technology, programming, and creativity. I enjoy exploring 
 
 ---
 
-## 🏆 GITHUB TROPHIES
+## 🏆 ACHIEVEMENTS & HIGHLIGHTS
 
 <div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=gilangpahriza&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" />
-
+  <img src="https://img.shields.io/badge/Focus-Fullstack%20%26%20AI-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" alt="Focus" />
+  <img src="https://img.shields.io/badge/University-Universitas%20Esa%20Unggul-0D1117?style=for-the-badge&logo=academia&logoColor=7B2FF7" alt="University" />
+  <img src="https://img.shields.io/badge/Stack-Python%20%7C%20Java%20%7C%20PostgreSQL-0D1117?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Stack" />
 </div>
 
----
 
-## 📈 CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gilangpahriza&bg_color=0D1117&color=00D9FF&line=7B2FF7&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
 
 ---
 
